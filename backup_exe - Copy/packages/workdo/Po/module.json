@@ -1,0 +1,9 @@
+{
+  "name": "Po",
+  "alias": "po",
+  "description": "Purchase Order & GRN module",
+  "priority": 0,
+  "providers": [
+    "Workdo\\Po\\Providers\\PoServiceProvider"
+  ]
+}

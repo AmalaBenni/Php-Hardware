@@ -1,0 +1,20 @@
+{
+  "name": "workdo/grn",
+  "description": "Workdo GRN module",
+  "type": "library",
+  "license": "MIT",
+  "autoload": {
+    "psr-4": {
+      "Workdo\\Grn\\": "src/"
+    }
+  },
+  "extra": {
+    "laravel": {
+      "providers": [
+        "Workdo\\Grn\\Providers\\GrnServiceProvider"
+      ]
+    }
+  },
+  "minimum-stability": "dev",
+  "prefer-stable": true
+}

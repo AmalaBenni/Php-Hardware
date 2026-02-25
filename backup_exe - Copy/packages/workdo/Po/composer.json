@@ -1,0 +1,20 @@
+{
+  "name": "workdo/po",
+  "description": "Workdo PO & GRN module",
+  "type": "library",
+  "license": "MIT",
+  "autoload": {
+    "psr-4": {
+      "Workdo\\Po\\": "src/"
+    }
+  },
+  "extra": {
+    "laravel": {
+      "providers": [
+        "Workdo\\Po\\Providers\\PoServiceProvider"
+      ]
+    }
+  },
+  "minimum-stability": "dev",
+  "prefer-stable": true
+}

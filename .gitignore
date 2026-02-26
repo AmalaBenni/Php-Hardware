@@ -1,0 +1,35 @@
+# Laravel
+/vendor/
+/node_modules/
+/public/storage
+/storage/*.key
+/bootstrap/cache/*.php
+
+# Environment files
+.env
+.env.*
+
+!.env.example
+
+# Logs
+storage/logs/*
+npm-debug.log
+yarn-error.log
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# IDE Files
+.vscode/
+.idea/
+
+# Testing
+.phpunit.result.cache
+
+# Build files
+/public/build
+/public/hot
+
+# Misc
+composer.phar
